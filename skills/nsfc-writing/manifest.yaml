@@ -1,5 +1,5 @@
 name: nsfc-writing
-version: 0.2.3
+version: 0.3.0
 description: >
   加载清单，也是参考文件加载条件的唯一出处。core 每次必读，sections 按用户
   涉及的章节读，references 按下列条件读。
@@ -55,6 +55,8 @@ references:
       path: references/worked-example.md
     - condition: 用户想参考往年获资助项目、结题报告，或已提供本地结题报告文件
       path: references/past-reports.md
+    - condition: 用户要求模拟专家评审、像评审一样看本子或打分
+      path: references/review-simulation.md
 
 scripts:
   - path: scripts/count_chars.py

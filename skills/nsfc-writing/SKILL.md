@@ -43,6 +43,7 @@ description: 用于撰写、修改、诊断国家自然科学基金（国自然�
 | [references/ai-assist.md](references/ai-assist.md) | 借助大模型自查与修改的方法和边界 |
 | [references/worked-example.md](references/worked-example.md) | 一个虚构课题从工作表到题目、摘要、内容、目标、问题、创新的完整示例 |
 | [references/past-reports.md](references/past-reports.md) | 往年结题报告去哪里找、读什么、怎么用 |
+| [references/review-simulation.md](references/review-simulation.md) | 分角色模拟评审与问题分级汇总 |
 
 | 脚本 | 用途 |
 |---|---|

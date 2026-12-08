@@ -14,6 +14,8 @@
 | 起草 | “根据这些材料帮我写摘要”“研究内容、研究目标、关键科学问题怎么写？” |
 | 修改 | “题目太长了，帮我改一改”“立项依据写得像综述，怎么改？” |
 | 诊断 | “帮我看看这份本子有什么问题”“为什么评审说没有亮点、太技术？” |
+| 模拟评审 | “像评审专家一样看看这份本子” |
+| 配图 | “技术路线图怎么画”“图太像 AI 生成的” |
 | 提交前自查 | “交之前帮我从头到尾检查一遍” |
 | 政策问答 | “今年青C正文要写哪几部分？”“青C要不要编预算？” |
 | 其他 | 英文题目与摘要、面上等项目的预算编制、参考往年结题报告 |
@@ -54,7 +56,7 @@ curl -fsSL https://raw.githubusercontent.com/Zenine/nsfc-writing/main/scripts/in
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Zenine/nsfc-writing/main/scripts/install.sh | bash -s -- --link   # 克隆后软链接；装的是分支时可用 git pull 更新
-curl -fsSL https://raw.githubusercontent.com/Zenine/nsfc-writing/main/scripts/install.sh | REF=v0.2.3 bash   # 安装指定版本
+curl -fsSL https://raw.githubusercontent.com/Zenine/nsfc-writing/main/scripts/install.sh | REF=v0.3.0 bash   # 安装指定版本
 ```
 
 其他选项：`TARGET=claude` 或 `TARGET=codex` 只装一个；`DEST=<skills 目录>` 指定 skills 目录，实际装到 `<skills 目录>/nsfc-writing`；目标已存在但不是本 skill 时脚本会停止。想先看脚本：下载后 `less install.sh` 再运行。脚本只下载、复制或软链接，不改任何配置文件。
@@ -115,7 +117,7 @@ python3 skills/nsfc-writing/scripts/merge_pages.py 报告图片目录 --name "�
 - 国家自然科学基金委员会《关于2026年度国家自然科学基金项目申请与结题等有关事项的通告》及 2026 年版申请书提纲。
 - 一套基金申请书写作培训课程的学习笔记：各章节写法和常见问题的许多要点来自这套课程。
 - 公旭中《从技术问题到科学问题：国家自然科学基金申请书写作指南》（科学出版社）中科学问题与科学假说的凝练方法。
-- 开源项目 [njzjz/nsfc-agent-skills](https://github.com/njzjz/nsfc-agent-skills)、[jiankang1991/nsfc-benzi-audit](https://github.com/jiankang1991/nsfc-benzi-audit) 中关于评审视角与科学问题凝练的思路。
+- 开源项目 [njzjz/nsfc-agent-skills](https://github.com/njzjz/nsfc-agent-skills)、[jiankang1991/nsfc-benzi-audit](https://github.com/jiankang1991/nsfc-benzi-audit) 中关于评审视角、科学问题凝练与立项前核查的思路；[huangwb8/ChineseResearchLaTeX](https://github.com/huangwb8/ChineseResearchLaTeX) 中分角色模拟评审、章节对应复核与引用核验的思路（均为 MIT 许可，skill 文本为重新整理）。
 - 维护者撰写多份基金申请书的实践经验。
 
 ## 开发

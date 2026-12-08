@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## v0.3.0 — 2026-12-08
+
+- 配图章节改写为统一结构，新增制图方式、版式与图件登记，`sections/figures.md`。
+- 新增分角色模拟评审与问题分级汇总，`references/review-simulation.md`。
+- 诊断新增立项前四项自查与定级前反证，`references/diagnosis.md`。
+- 用语新增判断式标题、事实说话、术语精度与强调规则，`references/wording.md`。
+- 创新点、研究基础、摘要、申请代码补对应关系与支撑度写法，相关 `sections/`。
+- 研究内容、年度计划、立项依据补章节对应与引用三层核验自检。
+- 省级项目补可行性报告结构、考核指标与现场答辩要点，`references/programs.md`。
+- 清单补预警期刊、引用核验与脚本化检查，`references/checklist.md`。
+- 新增用例 O（模拟评审）、P（技术路线图配图）。
+
 ## v0.2.3 — 2026-11-25
 
 - 新增 `fetch_report.py`：用户完成滑块验证后，用报告令牌逐页下载结题报告。
