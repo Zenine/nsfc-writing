@@ -43,7 +43,7 @@ references:
       path: references/policy-2026.md
     - condition: program 不是 youth-c，或年度计划、预算、篇幅与项目类型有关
       path: references/programs.md
-    - condition: 起草或修改任何正文
+    - condition: 起草或修改任何正文，或模拟评审
       path: references/wording.md
     - condition: task 为 diagnose，或用户说流水账、没亮点、太技术、AI味
       path: references/diagnosis.md
